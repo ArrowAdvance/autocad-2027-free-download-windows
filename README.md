@@ -1,6 +1,11 @@
-# AutoCAD 2027
-
-DWG-native 2D drafting and 3D modeling CAD platform for Windows with specialized toolsets
+<p align="center"><img src="screenshots/logo.png" alt="AutoCAD 2027 logo" width="96"></p>
+<h1 align="center">AutoCAD 2027</h1>
+<p align="center">DWG-native 2D drafting and 3D modeling CAD platform for Windows with specialized toolsets</p>
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
+  <img alt="Version" src="https://img.shields.io/badge/version-2027.1.1-informational">
+</p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -59,25 +64,40 @@ Open or create a DWG drawing, choose a workspace such as Drafting or 3D Modeling
 
 ## FAQ
 
-### Does AutoCAD 2027 still run on Windows 10?
+<details>
+<summary>Does AutoCAD 2027 still run on Windows 10?</summary>
 
 No. Autodesk's official requirements list 64-bit Windows 11 only. For Windows 10 machines, 2025 and 2026 remain the options.
 
-### How much RAM is enough for 3D work?
+</details>
+
+<details>
+<summary>How much RAM is enough for 3D work?</summary>
 
 16 GB is the documented basic level. Autodesk recommends 32 GB and notes 32 GB or more for large point clouds and heavy 3D models.
 
-### What is the difference between AutoCAD and the toolsets?
+</details>
+
+<details>
+<summary>What is the difference between AutoCAD and the toolsets?</summary>
 
 Core AutoCAD handles general drafting and 3D. Toolsets add vertical capabilities like Architecture, Mechanical, Electrical, MEP, Plant 3D and Map 3D on top of the same DWG engine.
 
-### Which graphics card is required for Fast visual styles?
+</details>
+
+<details>
+<summary>Which graphics card is required for Fast visual styles?</summary>
 
 Fast visual styles need DirectX 12 with feature level 12_0. The recommended card class is 8 GB VRAM with around 106 GB/s memory bandwidth.
 
-### Do I need Microsoft Office installed?
+</details>
+
+<details>
+<summary>Do I need Microsoft Office installed?</summary>
 
 Only for features that exchange data with Excel or Access. Those tools need Microsoft 365 Access Runtime (x64) or a supported 64-bit Office release.
+
+</details>
 
 ## Notes
 
