@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="AutoCAD 2027 logo" width="96"></p>
 <h1 align="center">AutoCAD 2027</h1>
 <p align="center">DWG-native 2D drafting and 3D modeling CAD platform for Windows with specialized toolsets</p>
+<p align="center"><b>AutoCAD 2027 2027.1.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -98,6 +99,14 @@ Fast visual styles need DirectX 12 with feature level 12_0. The recommended card
 Only for features that exchange data with Excel or Access. Those tools need Microsoft 365 Access Runtime (x64) or a supported 64-bit Office release.
 
 </details>
+
+<details>
+<summary>Where can I download AutoCAD 2027 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the AutoCAD 2027 2027.1.1 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: autocad 2027 free download, autocad 2027 download for Windows.
+
+</details>
+
 
 ## Notes
 
