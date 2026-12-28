@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="AutoCAD 2027 logo" width="96"></p>
 <h1 align="center">AutoCAD 2027</h1>
 <p align="center">DWG-native 2D drafting and 3D modeling CAD platform for Windows with specialized toolsets</p>
-<p align="center"><b>AutoCAD 2027 2027.1.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>AutoCAD 2027 2027.1.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2027.1.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,23 +20,29 @@ The Windows build here was assembled by independent maintainers, not by Autodesk
 
 ## Screenshots
 
-![AutoCAD 2027 workspace with ribbon, ViewCube and 3D solid model](screenshots/acad_interface.png)
+![AutoCAD 2027 workspace with ribbon, ViewCube and 3D solid model](screenshots/autocad-2027-2.png)
 
-![AutoCAD 2D drafting interface with dark viewport and command line](screenshots/acad_2014.png)
+![AutoCAD 2D drafting interface with dark viewport and command line](screenshots/autocad-2027-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
 
-The DWG engine opens, edits, plots and publishes AutoCAD 2018 through 2027 drawings with full round-trip fidelity and trust marks. In 2D you get dynamic blocks, associative dimensions, layer states, tables, multileaders and field-driven text for production drawings.
 
-3D covers solids, surfaces, meshes, point clouds, section planes and Fast visual styles on DirectX 12 hardware. Sheet sets and the PDF workflow publish multipage PDFs, import PDF geometry, and share drawings with the AutoCAD web and mobile companion apps.
+- The DWG engine opens, edits, plots and publishes AutoCAD 2018 through 2027 drawings with full round-trip fidelity and trust marks. In 2D you get dynamic blocks, associative dimensions, layer states, tables, multileaders and field-driven text for production drawings.
+- 3D covers solids, surfaces, meshes, point clouds, section planes and Fast visual styles on DirectX 12 hardware. Sheet sets and the PDF workflow publish multipage PDFs, import PDF geometry, and share drawings with the AutoCAD web and mobile companion apps.
+- **Specialized** toolsets install on top of core AutoCAD: Architecture, Mechanical, Electrical, MEP, Plant 3D, Map 3D and Raster Design. Automation runs through AutoLISP, Visual LISP, ActiveX, ObjectARX and .NET 10 APIs. Drawing compare, markups, shared views and Traces keep reviewers on the same revision.
 
-Specialized toolsets install on top of core AutoCAD: Architecture, Mechanical, Electrical, MEP, Plant 3D, Map 3D and Raster Design. Automation runs through AutoLISP, Visual LISP, ActiveX, ObjectARX and .NET 10 APIs. Drawing compare, markups, shared views and Traces keep reviewers on the same revision.
+## What's new in 2027.1.1
 
-## How it works
+- **Native DWG engine**
+- **2D drafting and annotation**
+- **3D modeling and visualization**
+- **Specialized toolsets**
+
+## How to install
 
 Follow the download button and select the Windows 64-bit AutoCAD 2027 package. Before running setup, confirm Windows 11 64-bit, at least 16 GB of RAM and roughly 10 GB of free SSD space.
 
@@ -115,6 +123,13 @@ This build is independent and has no connection to Autodesk. Product names and l
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: autocad 2027 · autocad 2027 free download · autocad 2027 full version · autocad 2027 offline installer · autocad 2027 windows 11 · autocad 2027 windows 10 · autocad 2027 setup · autocad 2027 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
