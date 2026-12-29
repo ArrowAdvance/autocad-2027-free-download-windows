@@ -30,7 +30,6 @@ The Windows build here was assembled by independent maintainers, not by Autodesk
 
 ## Features
 
-
 - The DWG engine opens, edits, plots and publishes AutoCAD 2018 through 2027 drawings with full round-trip fidelity and trust marks. In 2D you get dynamic blocks, associative dimensions, layer states, tables, multileaders and field-driven text for production drawings.
 - 3D covers solids, surfaces, meshes, point clouds, section planes and Fast visual styles on DirectX 12 hardware. Sheet sets and the PDF workflow publish multipage PDFs, import PDF geometry, and share drawings with the AutoCAD web and mobile companion apps.
 - **Specialized** toolsets install on top of core AutoCAD: Architecture, Mechanical, Electrical, MEP, Plant 3D, Map 3D and Raster Design. Automation runs through AutoLISP, Visual LISP, ActiveX, ObjectARX and .NET 10 APIs. Drawing compare, markups, shared views and Traces keep reviewers on the same revision.
@@ -115,7 +114,6 @@ Use the download button on this page — it opens the AutoCAD 2027 2027.1.1 offl
 
 </details>
 
-
 ## Notes
 
 This build is independent and has no connection to Autodesk. Product names and logos remain with their owners, and no endorsement is implied. The package is provided as is, without warranty.
@@ -123,9 +121,6 @@ This build is independent and has no connection to Autodesk. Product names and l
 <p align="center">
   <a href="https://software-expert.cc/download_autocad-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: autocad 2027 · autocad 2027 free download · autocad 2027 full version · autocad 2027 offline installer · autocad 2027 windows 11 · autocad 2027 windows 10 · autocad 2027 setup · autocad 2027 x64*
 
 ## Credits
 
