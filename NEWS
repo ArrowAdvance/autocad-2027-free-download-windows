@@ -1,5 +1,0 @@
-== 2027.1.1 (2026-12-03) ==
-
-- updated codec mappings
-- fixed crash on window resize
-- fixed race in shutdown path

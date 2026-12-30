@@ -1,9 +1,0 @@
-*.dll
-obj/
-*.exe
-*.o
-*.log
-*.lib
-build/
-.cache/
-bin/Debug/
