@@ -1,14 +1,16 @@
 <p align="center"><img src="screenshots/logo.png" alt="AutoCAD 2027 logo" width="96"></p>
-<h1 align="center">AutoCAD 2027 — Free Download for Windows 10 and 11</h1>
+<h1 align="center">AutoCAD 2027 for Windows 11 — Free Trial, Requirements and Setup</h1>
 <p align="center">DWG-native 2D drafting and 3D modeling CAD platform for Windows with specialized toolsets</p>
-<p align="center"><b>AutoCAD 2027 2027.1.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><b>AutoCAD 2027 2027.1.1 — free download for Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-11-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2027.1.1-informational">
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.autodesk.com/products/autocad/free-trial">autodesk.com/products/autocad/free-trial</a></p>
 
 AutoCAD 2027, version 2027.1.1, is Autodesk's CAD application for Windows with native DWG drafting, parametric 3D modeling and the industry toolsets in one desktop package. The 2027 release moves the baseline to 64-bit Windows 11, switches to .NET 10, and adds support for high-resolution displays, large point clouds and multi-toolset installs.
 
@@ -35,7 +37,7 @@ The Windows build here was assembled by independent maintainers, not by Autodesk
 
 ## How to install
 
-Follow the download button and select the Windows 64-bit AutoCAD 2027 package. Before running setup, confirm Windows 11 64-bit, at least 16 GB of RAM and roughly 10 GB of free SSD space.
+Pick the Windows 64-bit AutoCAD 2027 package on the official Autodesk page. Before running setup, confirm Windows 11 64-bit, at least 16 GB of RAM and roughly 10 GB of free SSD space.
 
 Launch setup and pick the core application plus any specialized toolsets you need. Each extra toolset adds its own footprint, so the installer can get large. Sign in after the first launch to activate the license and let setup finish configuring the .NET and Access runtime components.
 
@@ -100,9 +102,23 @@ Only for features that exchange data with Excel or Access. Those tools need Micr
 </details>
 
 <details>
-<summary>Where can I download AutoCAD 2027 for Windows 11/10?</summary>
+<summary>Where can I get AutoCAD 2027 for Windows 11?</summary>
 
-Use the download button on this page — it opens the AutoCAD 2027 2027.1.1 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: autocad 2027 free download, autocad 2027 download for Windows.
+Autodesk offers a 15-day free trial, Education access for eligible students and educators, and licensed subscriptions through Autodesk Account (Install or Direct Download). Requirements, install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Is AutoCAD 2027 free for everyone?</summary>
+
+Autodesk offers a 15-day free trial; eligible students and educators can apply for Education access. Commercial use requires a license.
+
+</details>
+
+<details>
+<summary>Can I use an offline installer?</summary>
+
+If it is available for your product, choose Direct Download in Autodesk Account for an offline installation package. Sign-in and licensing requirements still apply.
 
 </details>
 
