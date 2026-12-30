@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AutoCAD 2027 won&#x27;t install or won&#x27;t start — troubleshooting</title>
-<meta name="description" content="Fix SmartScreen warnings, antivirus blocks, admin permissions and broken previous installs for AutoCAD 2027.">
+<title>AutoCAD 2027 setup checks | OS, account and update</title>
+<meta name="description" content="Check Windows compatibility, product access and the installed build before troubleshooting an Autodesk installation.">
 <link rel="canonical" href="https://arrowadvance.github.io/autocad-2027-free-download-windows/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,20 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>AutoCAD Guide</strong></a><a href="https://github.com/ArrowAdvance/autocad-2027-free-download-windows">View on GitHub</a></nav>
 <main>
-<h1>AutoCAD 2027: installer won't run or the app won't start</h1>
-<p class="lead">Most install failures on Windows 10 and 11 come from SmartScreen, missing permissions, a partial previous install or an over-eager antivirus. Work through these checks in order.</p>
-<h2>1. Windows protected your PC (SmartScreen)</h2>
-<p>If Windows shows "Windows protected your PC", choose <strong>More info</strong>, confirm the publisher and app name, then press <strong>Run anyway</strong>. SmartScreen warns about any installer that has not yet built download reputation — it is not proof of a problem.</p>
-<h2>2. Antivirus blocks the installer</h2>
-<p>Check the antivirus quarantine or history panel for the blocked file. If you trust the source, restore it with an exclusion and rerun the installer. Verify the file came from the official source listed on the <a href="index.html">home page</a>.</p>
-<h2>3. Run the installer as administrator</h2>
-<p>Right-click the installer and choose <strong>Run as administrator</strong>. Some steps (services, system folders) need elevation even when your account is an administrator.</p>
-<h2>4. Remove a broken previous install</h2>
-<p>Settings → Apps → Installed apps → find AutoCAD → Uninstall. Restart Windows, then install again. Leftover settings are usually kept in <code>%AppData%</code>; back up that folder before deleting anything.</p>
-<h2>5. The app starts and closes immediately</h2>
-<p>Install current Windows updates and the latest Microsoft Visual C++ Redistributable, then check the application's log folder. Note that the antivirus may be removing a DLL — check its quarantine again.</p>
-<h2>6. Installation is fine but a feature is missing</h2>
-<p>Some features depend on optional components or a different edition. Check the <a href="faq.html">FAQ</a> and the <a href="requirements.html">requirements</a> before reinstalling.</p>
+<h1>AutoCAD 2027 setup checks | OS, account and update</h1>
+<p class="lead">Common checks for AutoCAD 2027 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. Check the Windows version first</h2>
+<p>Autodesk&#x27;s release-specific requirements for AutoCAD 2027 list 64-bit Windows 11. Windows 10 is outside that published configuration: AutoCAD 2025 and 2026 remain the options for Windows 10 machines.</p>
+<h2>2. Trial, Education or licensed access</h2>
+<p>Autodesk offers a 15-day free trial. Eligible students and educators can apply for Education access separately. Commercial use requires the appropriate license.</p>
+<h2>3. Install or Direct Download in Autodesk Account</h2>
+<p>Sign in to Autodesk Account, open the product and pick Install or Direct Download. Direct Download provides a single installer for offline installation where it is available for your product; signing in and licensing are still required.</p>
+<h2>4. Verify the 2027.1.1 update</h2>
+<p>Open the About dialog and check for X.156.0.0 AutoCAD 2027.1.1. If the number differs, compare with Autodesk&#x27;s update notes for 2027.</p>
+<h2>5. Setup fails or sign-in does not complete</h2>
+<p>Confirm Windows 11 64-bit, enough free disk space (10 GB or more) and a stable connection to Autodesk services during sign-in. Close other Autodesk products and rerun setup as administrator.</p>
+<h2>6. A specialized toolset is missing</h2>
+<p>Toolsets (Architecture, Mechanical, Electrical, MEP, Plant 3D, Map 3D and others) are separate installs. Rerun the installer or Autodesk Account to add a toolset; each one adds its own disk footprint.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/ArrowAdvance/autocad-2027-free-download-windows">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
