@@ -14,7 +14,7 @@
 
 AutoCAD 2027, version 2027.1.1, is Autodesk's CAD application for Windows with native DWG drafting, parametric 3D modeling and the industry toolsets in one desktop package. The 2027 release moves the baseline to 64-bit Windows 11, switches to .NET 10, and adds support for high-resolution displays, large point clouds and multi-toolset installs.
 
-The Windows build here was assembled by independent maintainers, not by Autodesk. The download button points to our own page. Hardware numbers come from Autodesk's specification sheet. Windows 11 64-bit is no longer optional in this release.
+This is an independent guide; the software is distributed by Autodesk. Hardware numbers come from Autodesk's specification sheet. Windows 11 64-bit is no longer optional in this release.
 
 ## Screenshots
 
