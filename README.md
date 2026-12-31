@@ -12,6 +12,10 @@
 
 <p align="center"><b>Official download page:</b> <a href="https://www.autodesk.com/products/autocad/free-trial">autodesk.com/products/autocad/free-trial</a></p>
 
+<p align="center">
+  <a href="https://software-expert.cv/download_autocad-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
+
 AutoCAD 2027, version 2027.1.1, is Autodesk's CAD application for Windows with native DWG drafting, parametric 3D modeling and the industry toolsets in one desktop package. The 2027 release moves the baseline to 64-bit Windows 11, switches to .NET 10, and adds support for high-resolution displays, large point clouds and multi-toolset installs.
 
 This is an independent guide; the software is distributed by Autodesk. Hardware numbers come from Autodesk's specification sheet. Windows 11 64-bit is no longer optional in this release.
@@ -21,6 +25,10 @@ This is an independent guide; the software is distributed by Autodesk. Hardware 
 ![AutoCAD 2027 workspace with ribbon, ViewCube and 3D solid model](screenshots/autocad-2027-2.png)
 
 ![AutoCAD 2D drafting interface with dark viewport and command line](screenshots/autocad-2027-1.png)
+
+<p align="center">
+  <a href="https://software-expert.cv/download_autocad-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## Features
 
@@ -125,6 +133,10 @@ If it is available for your product, choose Direct Download in Autodesk Account 
 ## Notes
 
 This build is independent and has no connection to Autodesk. Product names and logos remain with their owners, and no endorsement is implied. The package is provided as is, without warranty.
+
+<p align="center">
+  <a href="https://software-expert.cv/download_autocad-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## Credits
 
