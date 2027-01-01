@@ -10,8 +10,6 @@
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
-<p align="center"><b>Official download page:</b> <a href="https://www.autodesk.com/products/autocad/overview">autodesk.com/products/autocad/overview</a></p>
-
 <p align="center">
   <a href="https://software-expert.cv/download_autocad-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
